@@ -1,0 +1,7 @@
+faiss-cpu==1.8.0
+tomli==2.0.1
+tomli_w==1.0.0
+libzero=0.0.8
+category-encoders==2.6.3
+
+icecream==2.1.3
